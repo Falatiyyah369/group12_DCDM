@@ -1,0 +1,16 @@
+gene_accession_id,assoc_id,source_row,entrez_id,source_human_symbol,source_mouse_symbol,mp_id,mp_name
+MGI:1338881,23334,23334,6768,ST14,St14,MP:0005370,liver/biliary system phenotype
+MGI:1338881,23334,23334,6768,ST14,St14,MP:0005371,limbs/digits/tail phenotype
+MGI:1338881,23334,23334,6768,ST14,St14,MP:0005376,homeostasis/metabolism phenotype
+MGI:1338881,23334,23334,6768,ST14,St14,MP:0005378,growth/size/body region phenotype
+MGI:1338881,23334,23334,6768,ST14,St14,MP:0005379,endocrine/exocrine gland phenotype
+MGI:1338881,23334,23334,6768,ST14,St14,MP:0005380,embryo phenotype
+MGI:1338881,23334,23334,6768,ST14,St14,MP:0005381,digestive/alimentary phenotype
+MGI:1338881,23334,23334,6768,ST14,St14,MP:0005382,craniofacial phenotype
+MGI:1338881,23334,23334,6768,ST14,St14,MP:0005384,cellular phenotype
+MGI:1338881,23334,23334,6768,ST14,St14,MP:0005386,behavior/neurological phenotype
+MGI:1338881,23334,23334,6768,ST14,St14,MP:0005387,immune system phenotype
+MGI:1338881,23334,23334,6768,ST14,St14,MP:0005391,vision/eye phenotype
+MGI:1338881,23334,23334,6768,ST14,St14,MP:0005397,hematopoietic system phenotype
+MGI:1338881,23334,23334,6768,ST14,St14,MP:0010768,mortality/aging
+MGI:1338881,23334,23334,6768,ST14,St14,MP:0010771,integument phenotype

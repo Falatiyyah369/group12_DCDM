@@ -1,0 +1,30 @@
+staging_fields 0
+result_fields 0
+orphans 0
+result_rows	analysis_ids	numeric_p_values	missing_p_values	rows_with_repeated_ids	originally_flagged_id_rows
+28055	28055	27763	292	0	1
+result_rows	course_matches	official_matches	missing_source_ids	unresolved_source_ids
+28055	22021	5748	286	0
+group_name	parameter_count	result_count
+Brain	13	133
+Cardiovascular	69	1444
+Images	549	1778
+Immune_Hematological	450	1647
+Metabolism_Endocrine	142	2266
+Weight	67	1086
+results_in_at_least_one_group
+7720
+total	missing_value	no_data	tissue_not_available
+28055	256	0	287
+
+24 example outputs saved, 6 reusable and 7 parameter audit queries ran
+6 Eaf1 outputs and parameter audit exports saved
+results 426 {'Gabrr2': 81, 'Lrrc49': 104, 'St14': 134, 'Krtap17-1': 99, 'Eaf1': 8}
+groups 430 {'Gabrr2': 82, 'Lrrc49': 105, 'St14': 134, 'Krtap17-1': 100, 'Eaf1': 9}
+procedures 787 {'Gabrr2': 153, 'Lrrc49': 206, 'St14': 259, 'Krtap17-1': 161, 'Eaf1': 8}
+Brain 2
+Weight 21
+Others: 20,335 results in the full database and 292 results in the example appendix.
+The six original group counts, combined results, summary and procedures matched the previous package.
+
+The database restore is byte-identical to the tested release. A repeat restore skipped the existing schema. All five query outputs matched before and after.

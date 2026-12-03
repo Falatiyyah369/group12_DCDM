@@ -1,0 +1,7 @@
+gene_accession_id,assoc_id,source_row,entrez_id,source_human_symbol,source_mouse_symbol,mp_id,mp_name
+MGI:1921677,5448,5448,85403,EAF1,Eaf1,MP:0002006,neoplasm
+MGI:1921677,5448,5448,85403,EAF1,Eaf1,MP:0005379,endocrine/exocrine gland phenotype
+MGI:1921677,5448,5448,85403,EAF1,Eaf1,MP:0005386,behavior/neurological phenotype
+MGI:1921677,5448,5448,85403,EAF1,Eaf1,MP:0005387,immune system phenotype
+MGI:1921677,5448,5448,85403,EAF1,Eaf1,MP:0005389,reproductive system phenotype
+MGI:1921677,5448,5448,85403,EAF1,Eaf1,MP:0010768,mortality/aging

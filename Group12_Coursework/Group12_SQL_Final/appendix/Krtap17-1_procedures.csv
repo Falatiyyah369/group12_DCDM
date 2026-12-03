@@ -1,0 +1,170 @@
+gene_accession_id,result_id,parameter_id,procedure_name,impc_parameter_orig_id,reference_parameter_name,reference_parameter_description
+MGI:1925164,430,IMPC_HIS_033_002,Histopathology,75559,Heart - MPATH pathological process term,
+MGI:1925164,492,IMPC_CSD_030_001,Combined SHIRPA and Dysmorphology,16854,Tremor,tremor
+MGI:1925164,492,IMPC_CSD_030_001,Combined SHIRPA and Dysmorphology,31910,Tremor,tremor
+MGI:1925164,492,IMPC_CSD_030_001,Combined SHIRPA and Dysmorphology,38128,Tremor,tremor
+MGI:1925164,872,,,,,
+MGI:1925164,1820,IMPC_EYE_010_001,Eye Morphology,20261,Iris/Pupil,iris_pupil
+MGI:1925164,1820,IMPC_EYE_010_001,Eye Morphology,46589,Iris/Pupil,iris_pupil
+MGI:1925164,1820,IMPC_EYE_010_001,Eye Morphology,85877,Iris/Pupil,iris_pupil
+MGI:1925164,2536,IMPC_CSD_069_001,Combined SHIRPA and Dysmorphology,16893,Upper teeth appearance,upper_teeth_appearance
+MGI:1925164,2536,IMPC_CSD_069_001,Combined SHIRPA and Dysmorphology,31935,Upper teeth appearance,upper_teeth_appearance
+MGI:1925164,2536,IMPC_CSD_069_001,Combined SHIRPA and Dysmorphology,38152,Upper teeth appearance,upper_teeth_appearance
+MGI:1925164,2812,,,,,
+MGI:1925164,3899,IMPC_XRY_001_001,X-ray,19236,Skull shape,skull_shape
+MGI:1925164,4127,IMPC_OFD_012_001,Open Field,16391,Periphery permanence time,periphery_permanence_time
+MGI:1925164,4395,IMPC_ABR_006_001,Auditory Brain Stem Response,18552,12kHz-evoked ABR Threshold,12khz_evoked_abr_threshold
+MGI:1925164,4395,IMPC_ABR_006_001,Auditory Brain Stem Response,29212,12kHz-evoked ABR Threshold,12khz_evoked_abr_threshold
+MGI:1925164,4474,IMPC_VIA_063_001,Viability Primary Screen,71972,Homozygous males viability,Outcome of viability assessment for homozygous males
+MGI:1925164,4584,IMPC_VIA_065_001,Viability Primary Screen,71974,Hemizygous males viability,Outcome of viability assessment for hemizygous males
+MGI:1925164,4637,IMPC_OFD_009_001,Open Field,16388,Whole arena average speed,whole_arena_average_speed
+MGI:1925164,4687,IMPC_IPG_010_001,Intraperitoneal glucose tolerance test (IPGTT),18310,Fasted blood glucose concentration,NA
+MGI:1925164,4895,IMPC_XRY_030_001,X-ray,19265,Brachydactyly,completeness_of_digits
+MGI:1925164,4917,IMPC_DXA_009_001,Body Composition (DEXA lean/fat),18996,Fat/Body weight,fat_body_weight
+MGI:1925164,5335,IMPC_IPG_011_001,Intraperitoneal glucose tolerance test (IPGTT),18311,Initial response to glucose challenge,NA
+MGI:1925164,5640,IMPC_CBC_014_001,Clinical Chemistry,21465,Alkaline phosphatase,alkaline_phosphatase
+MGI:1925164,5640,IMPC_CBC_014_001,Clinical Chemistry,30291,Alkaline phosphatase,alkaline_phosphatase
+MGI:1925164,5640,IMPC_CBC_014_001,Clinical Chemistry,37391,Alkaline phosphatase,alkaline_phosphatase
+MGI:1925164,5745,IMPC_HEM_001_001,Hematology,21172,White blood cell count,white_blood_cell_count
+MGI:1925164,5745,IMPC_HEM_001_001,Hematology,29774,White blood cell count,white_blood_cell_count
+MGI:1925164,5754,IMPC_FER_001_001,Fertility of Homozygous Knock-out Mice,27320,Gross Findings Male,gross_findings
+MGI:1925164,5909,IMPC_CSD_070_001,Combined SHIRPA and Dysmorphology,16894,Lower teeth appearance,lower_teeth_appearance
+MGI:1925164,5909,IMPC_CSD_070_001,Combined SHIRPA and Dysmorphology,31936,Lower teeth appearance,lower_teeth_appearance
+MGI:1925164,5909,IMPC_CSD_070_001,Combined SHIRPA and Dysmorphology,38153,Lower teeth appearance,lower_teeth_appearance
+MGI:1925164,5955,IMPC_OFD_022_001,Open Field,16401,Percentage center time,percentage_center_time
+MGI:1925164,6122,IMPC_XRY_027_001,X-ray,19262,Joints,joints
+MGI:1925164,6200,IMPC_FER_019_001,Fertility of Homozygous Knock-out Mice,27338,Gross Findings Female,
+MGI:1925164,6477,IMPC_HIS_239_002,Histopathology,75531,Brown adipose tissue - MPATH pathological process term,
+MGI:1925164,7387,IMPC_HIS_075_002,Histopathology,75631,Small intestine - MPATH pathological process term,
+MGI:1925164,7399,IMPC_EYE_002_001,Eye Morphology,20253,Bulging eye,bulging_eye
+MGI:1925164,7399,IMPC_EYE_002_001,Eye Morphology,46581,Bulging eye,bulging_eye
+MGI:1925164,7399,IMPC_EYE_002_001,Eye Morphology,85869,Bulging eye,bulging_eye
+MGI:1925164,7933,IMPC_HEM_030_001,Hematology,29802,Neutrophil cell count,A white blood cell (WBC) count measures the number of white blood cells in your blood. A WBC differential determines the percentage of each type of white blood cell present in your blood. A differential can also detect immature white blood cells or any abnormalities both of which are signs of a potential problem.
+MGI:1925164,8073,IMPC_OFD_020_001,Open Field,16399,Distance travelled - total,distance_travelled_total
+MGI:1925164,8127,,,,,
+MGI:1925164,8260,IMPC_HEM_037_001,Hematology,29809,Basophil cell count,A white blood cell (WBC) count measures the number of white blood cells in your blood. A WBC differential determines the percentage of each type of white blood cell present in your blood. A differential can also detect immature white blood cells or any abnormalities both of which are signs of a potential problem.
+MGI:1925164,8280,IMPC_HIS_051_002,Histopathology,75579,Lung - MPATH pathological process term,
+MGI:1925164,8667,IMPC_HIS_015_002,Histopathology,75635,Spinal cord - MPATH pathological process term,
+MGI:1925164,8982,IMPC_HIS_009_002,Histopathology,75547,Eye - MPATH pathological process term,
+MGI:1925164,9015,IMPC_GRS_009_001,Grip Strength,17595,Forelimb and hindlimb grip strength measurement mean,forelimb_and_hindlimb_grip_strength_measurement_mean
+MGI:1925164,9227,IMPC_CSD_073_001,Combined SHIRPA and Dysmorphology,16897,Genitalia - morphology,genitalia_morphology
+MGI:1925164,9227,IMPC_CSD_073_001,Combined SHIRPA and Dysmorphology,31939,Genitalia - morphology,genitalia_morphology
+MGI:1925164,9227,IMPC_CSD_073_001,Combined SHIRPA and Dysmorphology,38156,Genitalia - morphology,genitalia_morphology
+MGI:1925164,9365,IMPC_ABR_008_001,Auditory Brain Stem Response,18554,18kHz-evoked ABR Threshold,18khz_evoked_abr_threshold
+MGI:1925164,9365,IMPC_ABR_008_001,Auditory Brain Stem Response,29214,18kHz-evoked ABR Threshold,18khz_evoked_abr_threshold
+MGI:1925164,9400,IMPC_HEM_019_001,Hematology,21197,Mean platelet volume,
+MGI:1925164,9400,IMPC_HEM_019_001,Hematology,29798,Mean platelet volume,
+MGI:1925164,9714,IMPC_HIS_039_002,Histopathology,75675,Trachea - MPATH pathological process term,
+MGI:1925164,10094,IMPC_HIS_003_002,Histopathology,75527,Brain - MPATH pathological process term,
+MGI:1925164,10886,IMPC_CSD_014_001,Combined SHIRPA and Dysmorphology,16838,Coat - hair texture / appearance - back,coat_hair_texture_appearance_back
+MGI:1925164,10886,IMPC_CSD_014_001,Combined SHIRPA and Dysmorphology,31894,Coat - hair texture / appearance - back,coat_hair_texture_appearance_back
+MGI:1925164,10886,IMPC_CSD_014_001,Combined SHIRPA and Dysmorphology,38112,Coat - hair texture / appearance - back,coat_hair_texture_appearance_back
+MGI:1925164,11032,IMPC_HEM_032_001,Hematology,29804,Lymphocyte cell count,A white blood cell (WBC) count measures the number of white blood cells in your blood. A WBC differential determines the percentage of each type of white blood cell present in your blood. A differential can also detect immature white blood cells or any abnormalities both of which are signs of a potential problem.
+MGI:1925164,11632,IMPC_CAL_017_001,Indirect Calorimetry,18116,Respiratory Exchange Ratio,respiratory_exchange_ratio
+MGI:1925164,11632,IMPC_CAL_017_001,Indirect Calorimetry,30950,Respiratory Exchange Ratio,respiratory_exchange_ratio
+MGI:1925164,11632,IMPC_CAL_017_001,Indirect Calorimetry,41418,Respiratory Exchange Ratio,respiratory_exchange_ratio
+MGI:1925164,11903,IMPC_CSD_005_001,Combined SHIRPA and Dysmorphology,16829,Coat - color - back,coat_color_back
+MGI:1925164,11903,IMPC_CSD_005_001,Combined SHIRPA and Dysmorphology,31885,Coat - color - back,coat_color_back
+MGI:1925164,11903,IMPC_CSD_005_001,Combined SHIRPA and Dysmorphology,38103,Coat - color - back,coat_color_back
+MGI:1925164,12175,IMPC_CSD_046_001,Combined SHIRPA and Dysmorphology,16870,Forelimb digit - size,forelimb_digit_size
+MGI:1925164,12175,IMPC_CSD_046_001,Combined SHIRPA and Dysmorphology,31920,Forelimb digit - size,forelimb_digit_size
+MGI:1925164,12175,IMPC_CSD_046_001,Combined SHIRPA and Dysmorphology,38137,Forelimb digit - size,forelimb_digit_size
+MGI:1925164,12626,IMPC_HIS_159_002,Histopathology,75619,Seminal vesicle - MPATH pathological process term,
+MGI:1925164,12653,IMPC_CSD_037_001,Combined SHIRPA and Dysmorphology,16861,Unexpected behaviors,unexpected_behaviors
+MGI:1925164,12653,IMPC_CSD_037_001,Combined SHIRPA and Dysmorphology,31917,Unexpected behaviors,unexpected_behaviors
+MGI:1925164,12653,IMPC_CSD_037_001,Combined SHIRPA and Dysmorphology,38134,Unexpected behaviors,unexpected_behaviors
+MGI:1925164,12986,IMPC_HIS_147_002,Histopathology,75539,Epididymis - MPATH pathological process term,
+MGI:1925164,13178,,,,,
+MGI:1925164,13260,IMPC_HEM_031_001,Hematology,29803,Lymphocyte differential count,A white blood cell (WBC) count measures the number of white blood cells in your blood. A WBC differential determines the percentage of each type of white blood cell present in your blood. A differential can also detect immature white blood cells or any abnormalities both of which are signs of a potential problem.
+MGI:1925164,13543,IMPC_DXA_007_001,Body Composition (DEXA lean/fat),18994,BMC/Body weight,bmc_body_weight
+MGI:1925164,13750,,,,,
+MGI:1925164,13907,,,,,
+MGI:1925164,13915,IMPC_CSD_015_001,Combined SHIRPA and Dysmorphology,16839,Coat - hair texture / appearance - head,coat_hair_texture_appearance_head
+MGI:1925164,13915,IMPC_CSD_015_001,Combined SHIRPA and Dysmorphology,31895,Coat - hair texture / appearance - head,coat_hair_texture_appearance_head
+MGI:1925164,13915,IMPC_CSD_015_001,Combined SHIRPA and Dysmorphology,38113,Coat - hair texture / appearance - head,coat_hair_texture_appearance_head
+MGI:1925164,14183,IMPC_HWT_008_001,Heart Weight,22507,Heart weight,heart_weight
+MGI:1925164,14746,IMPC_OFD_014_001,Open Field,16393,Center distance travelled,center_distance_travelled
+MGI:1925164,14775,IMPC_EYE_003_001,Eye Morphology,20254,Eye Hemorrhage or Blood Presence,eye_hemorrhage_or_blood_presence
+MGI:1925164,14775,IMPC_EYE_003_001,Eye Morphology,46582,Eye Hemorrhage or Blood Presence,eye_hemorrhage_or_blood_presence
+MGI:1925164,14775,IMPC_EYE_003_001,Eye Morphology,85870,Eye Hemorrhage or Blood Presence,eye_hemorrhage_or_blood_presence
+MGI:1925164,14776,IMPC_EYE_019_001,Eye Morphology,20270,Synechia,synechia
+MGI:1925164,14776,IMPC_EYE_019_001,Eye Morphology,46598,Synechia,synechia
+MGI:1925164,14776,IMPC_EYE_019_001,Eye Morphology,85886,Synechia,synechia
+MGI:1925164,14978,IMPC_CSD_040_002,Combined SHIRPA and Dysmorphology,31954,Forepaw - size,forepaw_size
+MGI:1925164,14978,IMPC_CSD_040_002,Combined SHIRPA and Dysmorphology,38171,Forepaw - size,forepaw_size
+MGI:1925164,15161,IMPC_CBC_015_001,Clinical Chemistry,21466,Total cholesterol,total_cholesterol
+MGI:1925164,15161,IMPC_CBC_015_001,Clinical Chemistry,30292,Total cholesterol,total_cholesterol
+MGI:1925164,15161,IMPC_CBC_015_001,Clinical Chemistry,37392,Total cholesterol,total_cholesterol
+MGI:1925164,15275,IMPC_CSD_016_001,Combined SHIRPA and Dysmorphology,16840,Coat - hair texture / appearance - abdomen,coat_hair_texture_appearance_abdomen
+MGI:1925164,15275,IMPC_CSD_016_001,Combined SHIRPA and Dysmorphology,31896,Coat - hair texture / appearance - abdomen,coat_hair_texture_appearance_abdomen
+MGI:1925164,15275,IMPC_CSD_016_001,Combined SHIRPA and Dysmorphology,38114,Coat - hair texture / appearance - abdomen,coat_hair_texture_appearance_abdomen
+MGI:1925164,15307,IMPC_HEM_004_001,Hematology,21175,Hematocrit,hematocrit
+MGI:1925164,15307,IMPC_HEM_004_001,Hematology,29777,Hematocrit,hematocrit
+MGI:1925164,15361,IMPC_EYE_092_002,Eye Morphology,85956,Retina (combined),
+MGI:1925164,15654,IMPC_CSD_008_001,Combined SHIRPA and Dysmorphology,16832,Coat - color pattern - back,coat_color_pattern_back
+MGI:1925164,15654,IMPC_CSD_008_001,Combined SHIRPA and Dysmorphology,31888,Coat - color pattern - back,coat_color_pattern_back
+MGI:1925164,15654,IMPC_CSD_008_001,Combined SHIRPA and Dysmorphology,38106,Coat - color pattern - back,coat_color_pattern_back
+MGI:1925164,15706,IMPC_EYE_011_001,Eye Morphology,20262,Pupil Position,pupil_position
+MGI:1925164,15706,IMPC_EYE_011_001,Eye Morphology,46590,Pupil Position,pupil_position
+MGI:1925164,15706,IMPC_EYE_011_001,Eye Morphology,85878,Pupil Position,pupil_position
+MGI:1925164,17257,,,,,
+MGI:1925164,17813,IMPC_CSD_068_001,Combined SHIRPA and Dysmorphology,16892,Teeth presence,teeth_presence
+MGI:1925164,17813,IMPC_CSD_068_001,Combined SHIRPA and Dysmorphology,31934,Teeth presence,teeth_presence
+MGI:1925164,17813,IMPC_CSD_068_001,Combined SHIRPA and Dysmorphology,38151,Teeth presence,teeth_presence
+MGI:1925164,18593,IMPC_DXA_008_001,Body Composition (DEXA lean/fat),18995,Lean/Body weight,lean_body_weight
+MGI:1925164,19188,IMPC_CSD_042_002,Combined SHIRPA and Dysmorphology,31956,Forepaw - shape,forepaw_shape
+MGI:1925164,19188,IMPC_CSD_042_002,Combined SHIRPA and Dysmorphology,38173,Forepaw - shape,forepaw_shape
+MGI:1925164,19319,IMPC_CSD_009_001,Combined SHIRPA and Dysmorphology,16833,Coat - color pattern - head,coat_color_pattern_head
+MGI:1925164,19319,IMPC_CSD_009_001,Combined SHIRPA and Dysmorphology,31889,Coat - color pattern - head,coat_color_pattern_head
+MGI:1925164,19319,IMPC_CSD_009_001,Combined SHIRPA and Dysmorphology,38107,Coat - color pattern - head,coat_color_pattern_head
+MGI:1925164,19679,IMPC_CBC_016_001,Clinical Chemistry,21467,HDL-cholesterol,hdl_cholesterol
+MGI:1925164,19679,IMPC_CBC_016_001,Clinical Chemistry,30293,HDL-cholesterol,hdl_cholesterol
+MGI:1925164,19679,IMPC_CBC_016_001,Clinical Chemistry,37393,HDL-cholesterol,hdl_cholesterol
+MGI:1925164,19893,IMPC_CBC_007_001,Clinical Chemistry,21458,Albumin,albumin
+MGI:1925164,19893,IMPC_CBC_007_001,Clinical Chemistry,30284,Albumin,albumin
+MGI:1925164,19893,IMPC_CBC_007_001,Clinical Chemistry,37384,Albumin,albumin
+MGI:1925164,20509,IMPC_HIS_253_002,Histopathology,75567,Knee joint - MPATH pathological process term,
+MGI:1925164,20534,IMPC_ECG_004_001,Electrocardiogram (ECG),28491,RR,
+MGI:1925164,20534,IMPC_ECG_004_001,Electrocardiogram (ECG),47599,RR,
+MGI:1925164,20534,IMPC_ECG_004_001,Electrocardiogram (ECG),89740,RR,
+MGI:1925164,20640,IMPC_HIS_135_002,Histopathology,75683,Urinary bladder - MPATH pathological process term,
+MGI:1925164,21065,IMPC_PAT_006_002,Gross Pathology and Tissue Collection,36942,Heart,heart
+MGI:1925164,21424,,,,,
+MGI:1925164,22828,IMPC_XRY_005_001,X-ray,19240,Teeth,teeth
+MGI:1925164,23084,IMPC_DXA_002_001,Body Composition (DEXA lean/fat),18989,Fat mass,fat_mass
+MGI:1925164,23624,IMPC_ABR_012_001,Auditory Brain Stem Response,18558,30kHz-evoked ABR Threshold,30khz_evoked_abr_threshold
+MGI:1925164,23624,IMPC_ABR_012_001,Auditory Brain Stem Response,29218,30kHz-evoked ABR Threshold,30khz_evoked_abr_threshold
+MGI:1925164,23656,IMPC_ECG_028_001,Electrocardiogram (ECG),89764,QT,
+MGI:1925164,23760,IMPC_DXA_003_001,Body Composition (DEXA lean/fat),18990,Lean mass,lean_mass
+MGI:1925164,24083,IMPC_CSD_050_002,Combined SHIRPA and Dysmorphology,31962,Forelimb nail - number,forelimb_nail_number
+MGI:1925164,24083,IMPC_CSD_050_002,Combined SHIRPA and Dysmorphology,38179,Forelimb nail - number,forelimb_nail_number
+MGI:1925164,24301,IMPC_HIS_288_002,Histopathology,75667,Tongue - MPATH pathological process term,
+MGI:1925164,25048,IMPC_ABR_010_001,Auditory Brain Stem Response,18556,24kHz-evoked ABR Threshold,24khz_evoked_abr_threshold
+MGI:1925164,25048,IMPC_ABR_010_001,Auditory Brain Stem Response,29216,24kHz-evoked ABR Threshold,24khz_evoked_abr_threshold
+MGI:1925164,25348,IMPC_XRY_031_001,X-ray,19266,Digit integrity,digit_integrity
+MGI:1925164,25382,IMPC_CSD_023_001,Combined SHIRPA and Dysmorphology,16847,Vibrissae - presence,vibrissae_presence
+MGI:1925164,25382,IMPC_CSD_023_001,Combined SHIRPA and Dysmorphology,31903,Vibrissae - presence,vibrissae_presence
+MGI:1925164,25382,IMPC_CSD_023_001,Combined SHIRPA and Dysmorphology,38121,Vibrissae - presence,vibrissae_presence
+MGI:1925164,25610,IMPC_CBC_008_001,Clinical Chemistry,21459,Total bilirubin,total_bilirubin
+MGI:1925164,25610,IMPC_CBC_008_001,Clinical Chemistry,30285,Total bilirubin,total_bilirubin
+MGI:1925164,25610,IMPC_CBC_008_001,Clinical Chemistry,37385,Total bilirubin,total_bilirubin
+MGI:1925164,25622,IMPC_HIS_141_002,Histopathology,75651,Testis - MPATH pathological process term,
+MGI:1925164,25879,IMPC_HIS_267_002,Histopathology,75591,Nasal cavity - MPATH pathological process term,
+MGI:1925164,26039,IMPC_EYE_027_001,Eye Morphology,20278,Persistence of hyaloid vascular system,persistence_of_hyaloid_vascular_system
+MGI:1925164,26039,IMPC_EYE_027_001,Eye Morphology,46603,Persistence of hyaloid vascular system,persistence_of_hyaloid_vascular_system
+MGI:1925164,26039,IMPC_EYE_027_001,Eye Morphology,85891,Persistence of hyaloid vascular system,persistence_of_hyaloid_vascular_system
+MGI:1925164,26040,IMPC_GRS_008_001,Grip Strength,17594,Forelimb grip strength measurement mean,forelimb_grip_strength_measurement_mean
+MGI:1925164,26314,IMPC_CBC_012_001,Clinical Chemistry,21463,Aspartate aminotransferase,aspartate_aminotransferase
+MGI:1925164,26314,IMPC_CBC_012_001,Clinical Chemistry,30289,Aspartate aminotransferase,aspartate_aminotransferase
+MGI:1925164,26314,IMPC_CBC_012_001,Clinical Chemistry,37389,Aspartate aminotransferase,aspartate_aminotransferase
+MGI:1925164,26896,IMPC_HIS_153_002,Histopathology,75607,Prostate gland - MPATH pathological process term,
+MGI:1925164,27409,IMPC_HIS_225_002,Histopathology,75551,Femur - MPATH pathological process term,
+MGI:1925164,27446,IMPC_HEM_008_001,Hematology,21179,Platelet count,platelet_count
+MGI:1925164,27446,IMPC_HEM_008_001,Hematology,29781,Platelet count,platelet_count
+MGI:1925164,27499,IMPC_HIS_111_002,Histopathology,75587,Mammary gland - MPATH pathological process term,
+MGI:1925164,27516,IMPC_HIS_027_002,Histopathology,75659,Thyroid - MPATH pathological process term,
+MGI:1925164,27594,IMPC_HEM_027_001,Hematology,21198,Red blood cell distribution width,
+MGI:1925164,27594,IMPC_HEM_027_001,Hematology,29799,Red blood cell distribution width,
+MGI:1925164,28119,IMPC_ECG_002_001,Electrocardiogram (ECG),28489,HR,NA
+MGI:1925164,28119,IMPC_ECG_002_001,Electrocardiogram (ECG),47597,HR,NA
+MGI:1925164,28119,IMPC_ECG_002_001,Electrocardiogram (ECG),89738,HR,NA
