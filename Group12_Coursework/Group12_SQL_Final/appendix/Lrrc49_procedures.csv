@@ -1,0 +1,225 @@
+gene_accession_id,result_id,parameter_id,procedure_name,impc_parameter_orig_id,reference_parameter_name,reference_parameter_description
+MGI:2442689,427,IMPC_PAT_009_002,Gross Pathology and Tissue Collection,36945,Lung,lung
+MGI:2442689,576,,,,,
+MGI:2442689,602,IMPC_GRS_011_001,Grip Strength,17597,Forelimb and hindlimb grip strength normalised against body weight,forelimb_and_hindlimb_grip_strength_normalised_against_body_weight
+MGI:2442689,861,IMPC_EYE_009_001,Eye Morphology,20260,Corneal vascularization,corneal_vascularization
+MGI:2442689,861,IMPC_EYE_009_001,Eye Morphology,46588,Corneal vascularization,corneal_vascularization
+MGI:2442689,861,IMPC_EYE_009_001,Eye Morphology,85876,Corneal vascularization,corneal_vascularization
+MGI:2442689,1184,,,,,
+MGI:2442689,1204,IMPC_CSD_045_001,Combined SHIRPA and Dysmorphology,16869,Hindlimb digit - number,hindlimb_digit_number
+MGI:2442689,1919,IMPC_CSD_008_001,Combined SHIRPA and Dysmorphology,16832,Coat - color pattern - back,coat_color_pattern_back
+MGI:2442689,1919,IMPC_CSD_008_001,Combined SHIRPA and Dysmorphology,31888,Coat - color pattern - back,coat_color_pattern_back
+MGI:2442689,1919,IMPC_CSD_008_001,Combined SHIRPA and Dysmorphology,38106,Coat - color pattern - back,coat_color_pattern_back
+MGI:2442689,2635,IMPC_HEM_005_001,Hematology,21176,Mean cell volume,mean_cell_volume
+MGI:2442689,2635,IMPC_HEM_005_001,Hematology,29778,Mean cell volume,mean_cell_volume
+MGI:2442689,3049,IMPC_CSD_006_001,Combined SHIRPA and Dysmorphology,16830,Coat - color - head,coat_color_head
+MGI:2442689,3049,IMPC_CSD_006_001,Combined SHIRPA and Dysmorphology,31886,Coat - color - head,coat_color_head
+MGI:2442689,3049,IMPC_CSD_006_001,Combined SHIRPA and Dysmorphology,38104,Coat - color - head,coat_color_head
+MGI:2442689,3555,,,,,
+MGI:2442689,3575,IMPC_CBC_014_001,Clinical Chemistry,21465,Alkaline phosphatase,alkaline_phosphatase
+MGI:2442689,3575,IMPC_CBC_014_001,Clinical Chemistry,30291,Alkaline phosphatase,alkaline_phosphatase
+MGI:2442689,3575,IMPC_CBC_014_001,Clinical Chemistry,37391,Alkaline phosphatase,alkaline_phosphatase
+MGI:2442689,3717,IMPC_CSD_074_001,Combined SHIRPA and Dysmorphology,16898,Mouth morphology,mouth_morphology
+MGI:2442689,3717,IMPC_CSD_074_001,Combined SHIRPA and Dysmorphology,31940,Mouth morphology,mouth_morphology
+MGI:2442689,3717,IMPC_CSD_074_001,Combined SHIRPA and Dysmorphology,38157,Mouth morphology,mouth_morphology
+MGI:2442689,4040,IMPC_CSD_025_001,Combined SHIRPA and Dysmorphology,16849,Head size,head_size
+MGI:2442689,4040,IMPC_CSD_025_001,Combined SHIRPA and Dysmorphology,31905,Head size,head_size
+MGI:2442689,4040,IMPC_CSD_025_001,Combined SHIRPA and Dysmorphology,38123,Head size,head_size
+MGI:2442689,4162,,,,,
+MGI:2442689,4263,IMPC_CSD_049_001,Combined SHIRPA and Dysmorphology,16873,Hindlimb digit - shape,hindlimb_digit_shape
+MGI:2442689,4886,IMPC_ECG_007_001,Electrocardiogram (ECG),28494,QRS,
+MGI:2442689,4886,IMPC_ECG_007_001,Electrocardiogram (ECG),47602,QRS,
+MGI:2442689,4886,IMPC_ECG_007_001,Electrocardiogram (ECG),89743,QRS,
+MGI:2442689,5099,IMPC_ECG_002_001,Electrocardiogram (ECG),28489,HR,NA
+MGI:2442689,5099,IMPC_ECG_002_001,Electrocardiogram (ECG),47597,HR,NA
+MGI:2442689,5099,IMPC_ECG_002_001,Electrocardiogram (ECG),89738,HR,NA
+MGI:2442689,5374,,,,,
+MGI:2442689,5952,,,,,
+MGI:2442689,6439,IMPC_CBC_005_001,Clinical Chemistry,21456,Creatinine,creatinine_enzymatic_method_preferred_
+MGI:2442689,6439,IMPC_CBC_005_001,Clinical Chemistry,30282,Creatinine,creatinine_enzymatic_method_preferred_
+MGI:2442689,6439,IMPC_CBC_005_001,Clinical Chemistry,37382,Creatinine,creatinine_enzymatic_method_preferred_
+MGI:2442689,6588,IMPC_CBC_012_001,Clinical Chemistry,21463,Aspartate aminotransferase,aspartate_aminotransferase
+MGI:2442689,6588,IMPC_CBC_012_001,Clinical Chemistry,30289,Aspartate aminotransferase,aspartate_aminotransferase
+MGI:2442689,6588,IMPC_CBC_012_001,Clinical Chemistry,37389,Aspartate aminotransferase,aspartate_aminotransferase
+MGI:2442689,6724,IMPC_ABR_012_001,Auditory Brain Stem Response,18558,30kHz-evoked ABR Threshold,30khz_evoked_abr_threshold
+MGI:2442689,6724,IMPC_ABR_012_001,Auditory Brain Stem Response,29218,30kHz-evoked ABR Threshold,30khz_evoked_abr_threshold
+MGI:2442689,6799,IMPC_EYE_014_001,Eye Morphology,20265,Pupil Light Response,pupil_light_response
+MGI:2442689,6799,IMPC_EYE_014_001,Eye Morphology,46593,Pupil Light Response,pupil_light_response
+MGI:2442689,6799,IMPC_EYE_014_001,Eye Morphology,85881,Pupil Light Response,pupil_light_response
+MGI:2442689,7487,IMPC_EYE_083_001,Eye Morphology,20334,Vitreous,
+MGI:2442689,7487,IMPC_EYE_083_001,Eye Morphology,46659,Vitreous,
+MGI:2442689,7487,IMPC_EYE_083_001,Eye Morphology,85947,Vitreous,
+MGI:2442689,7496,IMPC_CSD_077_001,Combined SHIRPA and Dysmorphology,16901,Contact righting,contact_righting
+MGI:2442689,7496,IMPC_CSD_077_001,Combined SHIRPA and Dysmorphology,31943,Contact righting,contact_righting
+MGI:2442689,7496,IMPC_CSD_077_001,Combined SHIRPA and Dysmorphology,38160,Contact righting,contact_righting
+MGI:2442689,7539,,,,,
+MGI:2442689,8210,IMPC_HEM_007_001,Hematology,21178,Mean cell hemoglobin concentration,mean_cell_hemoglobin_concentration
+MGI:2442689,8210,IMPC_HEM_007_001,Hematology,29780,Mean cell hemoglobin concentration,mean_cell_hemoglobin_concentration
+MGI:2442689,8236,IMPC_CBC_009_001,Clinical Chemistry,21460,Calcium,calcium
+MGI:2442689,8236,IMPC_CBC_009_001,Clinical Chemistry,30286,Calcium,calcium
+MGI:2442689,8236,IMPC_CBC_009_001,Clinical Chemistry,37386,Calcium,calcium
+MGI:2442689,8784,IMPC_CSD_009_001,Combined SHIRPA and Dysmorphology,16833,Coat - color pattern - head,coat_color_pattern_head
+MGI:2442689,8784,IMPC_CSD_009_001,Combined SHIRPA and Dysmorphology,31889,Coat - color pattern - head,coat_color_pattern_head
+MGI:2442689,8784,IMPC_CSD_009_001,Combined SHIRPA and Dysmorphology,38107,Coat - color pattern - head,coat_color_pattern_head
+MGI:2442689,8823,,,,,
+MGI:2442689,8837,IMPC_CSD_026_001,Combined SHIRPA and Dysmorphology,16850,Head morphology,head_morphology
+MGI:2442689,8837,IMPC_CSD_026_001,Combined SHIRPA and Dysmorphology,31906,Head morphology,head_morphology
+MGI:2442689,8837,IMPC_CSD_026_001,Combined SHIRPA and Dysmorphology,38124,Head morphology,head_morphology
+MGI:2442689,9042,,,,,
+MGI:2442689,9130,IMPC_CSD_007_001,Combined SHIRPA and Dysmorphology,16831,Coat - color - abdomen,coat_color_abdomen
+MGI:2442689,9130,IMPC_CSD_007_001,Combined SHIRPA and Dysmorphology,31887,Coat - color - abdomen,coat_color_abdomen
+MGI:2442689,9130,IMPC_CSD_007_001,Combined SHIRPA and Dysmorphology,38105,Coat - color - abdomen,coat_color_abdomen
+MGI:2442689,9190,IMPC_CBC_058_001,Clinical Chemistry,37434,Cholesterol ratio,TC/HDLC ratio
+MGI:2442689,9504,IMPC_PAT_007_002,Gross Pathology and Tissue Collection,36943,Trachea,trachea
+MGI:2442689,9627,IMPC_PAT_001_002,Gross Pathology and Tissue Collection,36937,Brain,brain
+MGI:2442689,9744,IMPC_ECG_004_001,Electrocardiogram (ECG),28491,RR,
+MGI:2442689,9744,IMPC_ECG_004_001,Electrocardiogram (ECG),47599,RR,
+MGI:2442689,9744,IMPC_ECG_004_001,Electrocardiogram (ECG),89740,RR,
+MGI:2442689,10011,IMPC_ACS_034_001,Acoustic Startle and Pre-pulse Inhibition (PPI),17754,% Pre-pulse inhibition - PPI2,_pre_pulse_inhibition_pp2
+MGI:2442689,10011,IMPC_ACS_034_001,Acoustic Startle and Pre-pulse Inhibition (PPI),28860,% Pre-pulse inhibition - PPI2,_pre_pulse_inhibition_pp2
+MGI:2442689,10011,IMPC_ACS_034_001,Acoustic Startle and Pre-pulse Inhibition (PPI),35595,% Pre-pulse inhibition - PPI2,_pre_pulse_inhibition_pp2
+MGI:2442689,10168,IMPC_PAT_022_002,Gross Pathology and Tissue Collection,36958,Skeletal muscle,skeletal_muscle
+MGI:2442689,10300,IMPC_EYE_019_001,Eye Morphology,20270,Synechia,synechia
+MGI:2442689,10300,IMPC_EYE_019_001,Eye Morphology,46598,Synechia,synechia
+MGI:2442689,10300,IMPC_EYE_019_001,Eye Morphology,85886,Synechia,synechia
+MGI:2442689,10626,IMPC_PAT_015_002,Gross Pathology and Tissue Collection,36951,Pancreas,pancreas
+MGI:2442689,10988,IMPC_PAT_023_002,Gross Pathology and Tissue Collection,36959,Urinary bladder,urinary_bladder
+MGI:2442689,11027,,,,,
+MGI:2442689,11212,IMPC_CSD_013_001,Combined SHIRPA and Dysmorphology,16837,Coat - hair distribution - abdomen,coat_hair_distribution_abdomen
+MGI:2442689,11212,IMPC_CSD_013_001,Combined SHIRPA and Dysmorphology,31893,Coat - hair distribution - abdomen,coat_hair_distribution_abdomen
+MGI:2442689,11212,IMPC_CSD_013_001,Combined SHIRPA and Dysmorphology,38111,Coat - hair distribution - abdomen,coat_hair_distribution_abdomen
+MGI:2442689,11376,IMPC_EYE_003_001,Eye Morphology,20254,Eye Hemorrhage or Blood Presence,eye_hemorrhage_or_blood_presence
+MGI:2442689,11376,IMPC_EYE_003_001,Eye Morphology,46582,Eye Hemorrhage or Blood Presence,eye_hemorrhage_or_blood_presence
+MGI:2442689,11376,IMPC_EYE_003_001,Eye Morphology,85870,Eye Hemorrhage or Blood Presence,eye_hemorrhage_or_blood_presence
+MGI:2442689,11516,IMPC_DXA_003_001,Body Composition (DEXA lean/fat),18990,Lean mass,lean_mass
+MGI:2442689,11844,,,,,
+MGI:2442689,11921,IMPC_CSD_070_001,Combined SHIRPA and Dysmorphology,16894,Lower teeth appearance,lower_teeth_appearance
+MGI:2442689,11921,IMPC_CSD_070_001,Combined SHIRPA and Dysmorphology,31936,Lower teeth appearance,lower_teeth_appearance
+MGI:2442689,11921,IMPC_CSD_070_001,Combined SHIRPA and Dysmorphology,38153,Lower teeth appearance,lower_teeth_appearance
+MGI:2442689,12078,IMPC_EYE_015_001,Eye Morphology,20266,Iris Pigmentation,iris_pigmentation
+MGI:2442689,12078,IMPC_EYE_015_001,Eye Morphology,46594,Iris Pigmentation,iris_pigmentation
+MGI:2442689,12078,IMPC_EYE_015_001,Eye Morphology,85882,Iris Pigmentation,iris_pigmentation
+MGI:2442689,12258,IMPC_CBC_008_001,Clinical Chemistry,21459,Total bilirubin,total_bilirubin
+MGI:2442689,12258,IMPC_CBC_008_001,Clinical Chemistry,30285,Total bilirubin,total_bilirubin
+MGI:2442689,12258,IMPC_CBC_008_001,Clinical Chemistry,37385,Total bilirubin,total_bilirubin
+MGI:2442689,12459,,,,,
+MGI:2442689,12647,IMPC_EYE_016_001,Eye Morphology,20267,Lens,lens
+MGI:2442689,12647,IMPC_EYE_016_001,Eye Morphology,46595,Lens,lens
+MGI:2442689,12647,IMPC_EYE_016_001,Eye Morphology,85883,Lens,lens
+MGI:2442689,13052,IMPC_GRS_009_001,Grip Strength,17595,Forelimb and hindlimb grip strength measurement mean,forelimb_and_hindlimb_grip_strength_measurement_mean
+MGI:2442689,13276,IMPC_HEM_006_001,Hematology,21177,Mean corpuscular hemoglobin,mean_corpuscular_hemoglobin
+MGI:2442689,13276,IMPC_HEM_006_001,Hematology,29779,Mean corpuscular hemoglobin,mean_corpuscular_hemoglobin
+MGI:2442689,14073,IMPC_EYE_092_001,Eye Morphology,20343,Retina (combined),NA
+MGI:2442689,14073,IMPC_EYE_092_001,Eye Morphology,46668,Retina (combined),
+MGI:2442689,14865,,,,,
+MGI:2442689,15569,IMPC_EYE_012_001,Eye Morphology,20263,Pupil Shape,pupil_shape
+MGI:2442689,15569,IMPC_EYE_012_001,Eye Morphology,46591,Pupil Shape,pupil_shape
+MGI:2442689,15569,IMPC_EYE_012_001,Eye Morphology,85879,Pupil Shape,pupil_shape
+MGI:2442689,15723,IMPC_CSD_039_001,Combined SHIRPA and Dysmorphology,16863,Limb grasp,limb_grasp
+MGI:2442689,15723,IMPC_CSD_039_001,Combined SHIRPA and Dysmorphology,31919,Limb grasp,limb_grasp
+MGI:2442689,15723,IMPC_CSD_039_001,Combined SHIRPA and Dysmorphology,38136,Limb grasp,limb_grasp
+MGI:2442689,15775,IMPC_EYE_026_001,Eye Morphology,20277,Retinal Blood Vessels Pattern,retinal_blood_vessels_pattern
+MGI:2442689,15775,IMPC_EYE_026_001,Eye Morphology,46602,Retinal Blood Vessels Pattern,retinal_blood_vessels_pattern
+MGI:2442689,15775,IMPC_EYE_026_001,Eye Morphology,85890,Retinal Blood Vessels Pattern,retinal_blood_vessels_pattern
+MGI:2442689,15994,IMPC_EYE_008_001,Eye Morphology,20259,Corneal opacity,corneal_opacity
+MGI:2442689,15994,IMPC_EYE_008_001,Eye Morphology,46587,Corneal opacity,corneal_opacity
+MGI:2442689,15994,IMPC_EYE_008_001,Eye Morphology,85875,Corneal opacity,corneal_opacity
+MGI:2442689,16254,IMPC_CSD_072_001,Combined SHIRPA and Dysmorphology,16896,Genitalia - size,genitalia_size
+MGI:2442689,16254,IMPC_CSD_072_001,Combined SHIRPA and Dysmorphology,31938,Genitalia - size,genitalia_size
+MGI:2442689,16254,IMPC_CSD_072_001,Combined SHIRPA and Dysmorphology,38155,Genitalia - size,genitalia_size
+MGI:2442689,16504,IMPC_CSD_005_001,Combined SHIRPA and Dysmorphology,16829,Coat - color - back,coat_color_back
+MGI:2442689,16504,IMPC_CSD_005_001,Combined SHIRPA and Dysmorphology,31885,Coat - color - back,coat_color_back
+MGI:2442689,16504,IMPC_CSD_005_001,Combined SHIRPA and Dysmorphology,38103,Coat - color - back,coat_color_back
+MGI:2442689,16887,,,,,
+MGI:2442689,16916,IMPC_CSD_051_001,Combined SHIRPA and Dysmorphology,16875,Hindlimb nail - number,hindlimb_nail_number
+MGI:2442689,17067,IMPC_ACS_033_001,Acoustic Startle and Pre-pulse Inhibition (PPI),17753,% Pre-pulse inhibition - PPI1,_pre_pulse_inhibition_pp1
+MGI:2442689,17067,IMPC_ACS_033_001,Acoustic Startle and Pre-pulse Inhibition (PPI),28859,% Pre-pulse inhibition - PPI1,_pre_pulse_inhibition_pp1
+MGI:2442689,17067,IMPC_ACS_033_001,Acoustic Startle and Pre-pulse Inhibition (PPI),35594,% Pre-pulse inhibition - PPI1,_pre_pulse_inhibition_pp1
+MGI:2442689,17927,IMPC_CSD_044_001,Combined SHIRPA and Dysmorphology,16868,Forelimb digit - number,forelimb_digit_number
+MGI:2442689,18259,IMPC_CSD_078_001,Combined SHIRPA and Dysmorphology,16902,Vocalization,vocalization
+MGI:2442689,18259,IMPC_CSD_078_001,Combined SHIRPA and Dysmorphology,31944,Vocalization,vocalization
+MGI:2442689,18259,IMPC_CSD_078_001,Combined SHIRPA and Dysmorphology,38161,Vocalization,vocalization
+MGI:2442689,18804,IMPC_ECG_010_001,Electrocardiogram (ECG),28497,HRV,
+MGI:2442689,18804,IMPC_ECG_010_001,Electrocardiogram (ECG),47604,HRV,
+MGI:2442689,18804,IMPC_ECG_010_001,Electrocardiogram (ECG),89745,HRV,
+MGI:2442689,18980,IMPC_CSD_069_001,Combined SHIRPA and Dysmorphology,16893,Upper teeth appearance,upper_teeth_appearance
+MGI:2442689,18980,IMPC_CSD_069_001,Combined SHIRPA and Dysmorphology,31935,Upper teeth appearance,upper_teeth_appearance
+MGI:2442689,18980,IMPC_CSD_069_001,Combined SHIRPA and Dysmorphology,38152,Upper teeth appearance,upper_teeth_appearance
+MGI:2442689,18984,,,,,
+MGI:2442689,19030,IMPC_EYE_006_001,Eye Morphology,20257,Narrow eye opening,narrow_eye_opening
+MGI:2442689,19030,IMPC_EYE_006_001,Eye Morphology,46585,Narrow eye opening,narrow_eye_opening
+MGI:2442689,19030,IMPC_EYE_006_001,Eye Morphology,85873,Narrow eye opening,narrow_eye_opening
+MGI:2442689,19097,IMPC_ACS_006_001,Acoustic Startle and Pre-pulse Inhibition (PPI),17727,Response amplitude - S,response_amplitude_s
+MGI:2442689,19097,IMPC_ACS_006_001,Acoustic Startle and Pre-pulse Inhibition (PPI),28834,Response amplitude - S,response_amplitude_s
+MGI:2442689,19097,IMPC_ACS_006_001,Acoustic Startle and Pre-pulse Inhibition (PPI),35569,Response amplitude - S,response_amplitude_s
+MGI:2442689,19645,IMPC_CSD_004_001,Combined SHIRPA and Dysmorphology,16828,Tail - morphology,tail_morphology
+MGI:2442689,19645,IMPC_CSD_004_001,Combined SHIRPA and Dysmorphology,31884,Tail - morphology,tail_morphology
+MGI:2442689,19645,IMPC_CSD_004_001,Combined SHIRPA and Dysmorphology,38102,Tail - morphology,tail_morphology
+MGI:2442689,19879,IMPC_CBC_010_001,Clinical Chemistry,21461,Phosphorus,phosphate
+MGI:2442689,19879,IMPC_CBC_010_001,Clinical Chemistry,30287,Phosphorus,phosphate
+MGI:2442689,19879,IMPC_CBC_010_001,Clinical Chemistry,37387,Phosphorus,phosphate
+MGI:2442689,20485,IMPC_HEM_002_001,Hematology,21173,Red blood cell count,red_blood_cell_count
+MGI:2442689,20485,IMPC_HEM_002_001,Hematology,29775,Red blood cell count,red_blood_cell_count
+MGI:2442689,20525,IMPC_IPG_011_001,Intraperitoneal glucose tolerance test (IPGTT),18311,Initial response to glucose challenge,NA
+MGI:2442689,20526,,,,,
+MGI:2442689,20603,IMPC_ECG_014_001,Electrocardiogram (ECG),28501,rMSSD,
+MGI:2442689,20603,IMPC_ECG_014_001,Electrocardiogram (ECG),47608,rMSSD,
+MGI:2442689,20603,IMPC_ECG_014_001,Electrocardiogram (ECG),89749,rMSSD,
+MGI:2442689,20800,IMPC_PAT_012_002,Gross Pathology and Tissue Collection,36948,Stomach,stomach
+MGI:2442689,20863,IMPC_CBC_007_001,Clinical Chemistry,21458,Albumin,albumin
+MGI:2442689,20863,IMPC_CBC_007_001,Clinical Chemistry,30284,Albumin,albumin
+MGI:2442689,20863,IMPC_CBC_007_001,Clinical Chemistry,37384,Albumin,albumin
+MGI:2442689,21138,IMPC_CSD_024_001,Combined SHIRPA and Dysmorphology,16848,Vibrissae - appearance,vibrissae_appearance
+MGI:2442689,21138,IMPC_CSD_024_001,Combined SHIRPA and Dysmorphology,31904,Vibrissae - appearance,vibrissae_appearance
+MGI:2442689,21138,IMPC_CSD_024_001,Combined SHIRPA and Dysmorphology,38122,Vibrissae - appearance,vibrissae_appearance
+MGI:2442689,21157,IMPC_CBC_015_001,Clinical Chemistry,21466,Total cholesterol,total_cholesterol
+MGI:2442689,21157,IMPC_CBC_015_001,Clinical Chemistry,30292,Total cholesterol,total_cholesterol
+MGI:2442689,21157,IMPC_CBC_015_001,Clinical Chemistry,37392,Total cholesterol,total_cholesterol
+MGI:2442689,21803,IMPC_CBC_004_001,Clinical Chemistry,21455,Urea (Blood Urea Nitrogen - BUN),urea
+MGI:2442689,21803,IMPC_CBC_004_001,Clinical Chemistry,30281,Urea (Blood Urea Nitrogen - BUN),urea
+MGI:2442689,21803,IMPC_CBC_004_001,Clinical Chemistry,37381,Urea (Blood Urea Nitrogen - BUN),urea
+MGI:2442689,21914,IMPC_CSD_023_001,Combined SHIRPA and Dysmorphology,16847,Vibrissae - presence,vibrissae_presence
+MGI:2442689,21914,IMPC_CSD_023_001,Combined SHIRPA and Dysmorphology,31903,Vibrissae - presence,vibrissae_presence
+MGI:2442689,21914,IMPC_CSD_023_001,Combined SHIRPA and Dysmorphology,38121,Vibrissae - presence,vibrissae_presence
+MGI:2442689,23068,IMPC_CSD_029_001,Combined SHIRPA and Dysmorphology,16853,Activity (body position),activity_body_position_
+MGI:2442689,23068,IMPC_CSD_029_001,Combined SHIRPA and Dysmorphology,31909,Activity (body position),activity_body_position_
+MGI:2442689,23068,IMPC_CSD_029_001,Combined SHIRPA and Dysmorphology,38127,Activity (body position),activity_body_position_
+MGI:2442689,23203,IMPC_DXA_005_001,Body Composition (DEXA lean/fat),18992,Bone Mineral Content (excluding skull),bone_mineral_content_excluding_skull_
+MGI:2442689,23688,IMPC_EYE_082_001,Eye Morphology,20333,Iris transilumination,
+MGI:2442689,23688,IMPC_EYE_082_001,Eye Morphology,46658,Iris transilumination,
+MGI:2442689,23688,IMPC_EYE_082_001,Eye Morphology,85946,Iris transilumination,
+MGI:2442689,24894,IMPC_CSD_079_001,Combined SHIRPA and Dysmorphology,16903,Aggression,aggression
+MGI:2442689,24894,IMPC_CSD_079_001,Combined SHIRPA and Dysmorphology,31945,Aggression,aggression
+MGI:2442689,24894,IMPC_CSD_079_001,Combined SHIRPA and Dysmorphology,38162,Aggression,aggression
+MGI:2442689,24966,IMPC_DXA_008_001,Body Composition (DEXA lean/fat),18995,Lean/Body weight,lean_body_weight
+MGI:2442689,25490,IMPC_PAT_014_002,Gross Pathology and Tissue Collection,36950,Large intestine,large_intestine
+MGI:2442689,25656,IMPC_EYE_002_001,Eye Morphology,20253,Bulging eye,bulging_eye
+MGI:2442689,25656,IMPC_EYE_002_001,Eye Morphology,46581,Bulging eye,bulging_eye
+MGI:2442689,25656,IMPC_EYE_002_001,Eye Morphology,85869,Bulging eye,bulging_eye
+MGI:2442689,25951,,,,,
+MGI:2442689,26250,IMPC_EYE_010_001,Eye Morphology,20261,Iris/Pupil,iris_pupil
+MGI:2442689,26250,IMPC_EYE_010_001,Eye Morphology,46589,Iris/Pupil,iris_pupil
+MGI:2442689,26250,IMPC_EYE_010_001,Eye Morphology,85877,Iris/Pupil,iris_pupil
+MGI:2442689,26285,IMPC_EYE_025_001,Eye Morphology,20276,Retinal Blood Vessels Structure,retinal_blood_vessels_structure
+MGI:2442689,26285,IMPC_EYE_025_001,Eye Morphology,46601,Retinal Blood Vessels Structure,retinal_blood_vessels_structure
+MGI:2442689,26285,IMPC_EYE_025_001,Eye Morphology,85889,Retinal Blood Vessels Structure,retinal_blood_vessels_structure
+MGI:2442689,26295,IMPC_CSD_016_001,Combined SHIRPA and Dysmorphology,16840,Coat - hair texture / appearance - abdomen,coat_hair_texture_appearance_abdomen
+MGI:2442689,26295,IMPC_CSD_016_001,Combined SHIRPA and Dysmorphology,31896,Coat - hair texture / appearance - abdomen,coat_hair_texture_appearance_abdomen
+MGI:2442689,26295,IMPC_CSD_016_001,Combined SHIRPA and Dysmorphology,38114,Coat - hair texture / appearance - abdomen,coat_hair_texture_appearance_abdomen
+MGI:2442689,26612,IMPC_ABR_006_001,Auditory Brain Stem Response,18552,12kHz-evoked ABR Threshold,12khz_evoked_abr_threshold
+MGI:2442689,26612,IMPC_ABR_006_001,Auditory Brain Stem Response,29212,12kHz-evoked ABR Threshold,12khz_evoked_abr_threshold
+MGI:2442689,26630,IMPC_CSD_030_001,Combined SHIRPA and Dysmorphology,16854,Tremor,tremor
+MGI:2442689,26630,IMPC_CSD_030_001,Combined SHIRPA and Dysmorphology,31910,Tremor,tremor
+MGI:2442689,26630,IMPC_CSD_030_001,Combined SHIRPA and Dysmorphology,38128,Tremor,tremor
+MGI:2442689,27417,IMPC_HEM_008_001,Hematology,21179,Platelet count,platelet_count
+MGI:2442689,27417,IMPC_HEM_008_001,Hematology,29781,Platelet count,platelet_count
+MGI:2442689,27452,IMPC_HWT_008_001,Heart Weight,22507,Heart weight,heart_weight
+MGI:2442689,27483,,,,,
+MGI:2442689,27599,IMPC_PAT_021_002,Gross Pathology and Tissue Collection,36957,Skin,skin
+MGI:2442689,27795,IMPC_DXA_002_001,Body Composition (DEXA lean/fat),18989,Fat mass,fat_mass
+MGI:2442689,27796,IMPC_EYE_005_001,Eye Morphology,20256,Eyelid closure,eyelid_closure
+MGI:2442689,27796,IMPC_EYE_005_001,Eye Morphology,46584,Eyelid closure,eyelid_closure
+MGI:2442689,27796,IMPC_EYE_005_001,Eye Morphology,85872,Eyelid closure,eyelid_closure
+MGI:2442689,28121,IMPC_CSD_012_001,Combined SHIRPA and Dysmorphology,16836,Coat - hair distribution - head,coat_hair_distribution_head
+MGI:2442689,28121,IMPC_CSD_012_001,Combined SHIRPA and Dysmorphology,31892,Coat - hair distribution - head,coat_hair_distribution_head
+MGI:2442689,28121,IMPC_CSD_012_001,Combined SHIRPA and Dysmorphology,38110,Coat - hair distribution - head,coat_hair_distribution_head

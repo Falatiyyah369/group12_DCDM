@@ -1,0 +1,8 @@
+gene_accession_id,assoc_id,source_row,entrez_id,source_human_symbol,source_mouse_symbol,mp_id,mp_name
+MGI:1925164,12875,12875,83902,KRTAP17-1,Krtap17-1,MP:0005367,renal/urinary system phenotype
+MGI:1925164,12875,12875,83902,KRTAP17-1,Krtap17-1,MP:0005375,adipose tissue phenotype
+MGI:1925164,12875,12875,83902,KRTAP17-1,Krtap17-1,MP:0005376,homeostasis/metabolism phenotype
+MGI:1925164,12875,12875,83902,KRTAP17-1,Krtap17-1,MP:0005378,growth/size/body region phenotype
+MGI:1925164,12875,12875,83902,KRTAP17-1,Krtap17-1,MP:0005386,behavior/neurological phenotype
+MGI:1925164,12875,12875,83902,KRTAP17-1,Krtap17-1,MP:0005390,skeleton phenotype
+MGI:1925164,12875,12875,83902,KRTAP17-1,Krtap17-1,MP:0010771,integument phenotype
