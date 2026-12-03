@@ -1,6 +1,0 @@
-example_gene,mouse_gene_mgi,allele,strain,results,grouped_results,mapped_parameter_no_group,source_parameter_unmatched,source_parameter_missing,null_p_values,gene_disease_terms,bespoke_associations,bespoke_mp_terms,chromosome4_transcripts
-Gabrr2,MGI:95626,Gabrr2<tm1b(KOMP)Wtsi>,C57BL/6NCrl,81,33,45,2,1,0,1,1,2,4
-Lrrc49,MGI:2442689,Lrrc49<tm1b(EUCOMM)Wtsi>,C57BL/6NJ,104,27,59,18,0,0,0,1,2,0
-St14,MGI:1338881,St14<tm1.1(KOMP)Vlcg>,C57BL/6NCrl,134,37,89,7,1,2,1,1,15,0
-Krtap17-1,MGI:1925164,Krtap171<tm1.1(KOMP)Vlcg>,C57BL/6NCrl,99,33,58,7,1,0,0,1,7,0
-Eaf1,MGI:1921677,Eaf1<tm1b(EUCOMM)Wtsi>,C57BL/6NTac,8,4,3,0,1,0,0,1,6,0
